@@ -1,0 +1,50 @@
+# File di configurazione con credenziali
+config.py
+
+# Backup e file temporanei
+*.bak
+*.tmp
+*~
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# MicroPython specifici
+.micropython/
+*.mpy
+
+# Log files
+*.log
+
+# Test files
+test_*.py
+*_test.py
+tests/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Documentation build
+docs/_build/
+docs/.doctrees/
+
+# OS specific
+Thumbs.db
